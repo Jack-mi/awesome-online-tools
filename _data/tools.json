@@ -383,5 +383,13 @@
     "name": "Destiny Matrix Calculator",
     "pricing": "Free",
     "url": "https://freedestinymatrixcalculator.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram.",
+    "featured": false,
+    "name": "RoofPitchLab — Roof Pitch Calculator",
+    "pricing": "Free",
+    "url": "https://roofpitchcalculator.app/"
   }
 ]
